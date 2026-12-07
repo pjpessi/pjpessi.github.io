@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priscila J. Pessi – Human Astronomer</title>
+  <meta name="description" content="Astronomer studying supernovae.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#" data-i18n="name">Priscila J. Pessi</a>
+    <nav aria-label="Main">
+      <a href="#research" data-i18n="nav.research">Research</a>
+      <a href="#publications" data-i18n="nav.pubs">Publications</a>
+      <a href="#talks" data-i18n="nav.talks">Talks</a>
+      <a href="#about" data-i18n="nav.about">Captcha</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <label class="lang">
+      <span class="sr" data-i18n="lang">Language</span>
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+      </select>
+    </label>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <h1 data-i18n="hero.title">Stellar forensics</h1>
+        <p class="lead" data-i18n="hero.lead" data-i18n-html>I am an Argentinian astronomer at the National Centre for Nuclear Research (NCBJ) in Warsaw. I study <a href="https://en.wikipedia.org/wiki/Supernova">supernovae</a> and other energetic transients that disguise themselves as supernovae.</p>
+      </div>
+      <!-- Decorative supernova remnant; replace with a real telescope image if you prefer -->
+      <svg class="chart" viewBox="0 0 240 240" role="img" aria-labelledby="chart-t">
+        <title id="chart-t" data-i18n="hero.alt">Illustration of a supernova explosion</title>
+
+        <!-- expanding shock shells -->
+        <circle class="shell s1" cx="120" cy="120" r="100" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="1 5"/>
+        <circle class="shell s2" cx="120" cy="120" r="72"  fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="3 4"/>
+        <circle class="shell s3" cx="120" cy="120" r="45"  fill="none" stroke="var(--gold)" stroke-width="1"/>
+
+        <!-- filaments thrown outward -->
+        <g stroke="currentColor" stroke-width=".9" stroke-linecap="round">
+          <line x1="120" y1="90" x2="120" y2="15"  transform="rotate(0 120 120)"/>
+          <line x1="120" y1="92" x2="120" y2="40"  transform="rotate(25 120 120)"/>
+          <line x1="120" y1="88" x2="120" y2="10"  transform="rotate(50 120 120)"/>
+          <line x1="120" y1="90" x2="120" y2="50"  transform="rotate(80 120 120)"/>
+          <line x1="120" y1="92" x2="120" y2="20"  transform="rotate(105 120 120)"/>
+          <line x1="120" y1="90" x2="120" y2="35"  transform="rotate(130 120 120)"/>
+          <line x1="120" y1="88" x2="120" y2="8"   transform="rotate(155 120 120)"/>
+          <line x1="120" y1="92" x2="120" y2="45"  transform="rotate(180 120 120)"/>
+          <line x1="120" y1="90" x2="120" y2="15"  transform="rotate(205 120 120)"/>
+          <line x1="120" y1="92" x2="120" y2="30"  transform="rotate(235 120 120)"/>
+          <line x1="120" y1="88" x2="120" y2="12"  transform="rotate(260 120 120)"/>
+          <line x1="120" y1="90" x2="120" y2="42"  transform="rotate(290 120 120)"/>
+          <line x1="120" y1="92" x2="120" y2="18"  transform="rotate(320 120 120)"/>
+          <line x1="120" y1="90" x2="120" y2="32"  transform="rotate(345 120 120)"/>
+        </g>
+
+        <!-- core -->
+        <circle class="glow" cx="120" cy="120" r="24" fill="var(--gold)" opacity=".25"/>
+        <circle cx="120" cy="120" r="9" fill="var(--gold)"/>
+
+        <!-- background stars -->
+        <g fill="currentColor">
+          <circle cx="20" cy="40" r="1.5"/><circle cx="215" cy="30" r="1.2"/>
+          <circle cx="30" cy="205" r="1.2"/><circle cx="220" cy="195" r="1.6"/>
+        </g>
+      </svg>
+    </section>
+
+    <section id="research">
+      <h2 data-i18n="research.h">Research</h2>
+      <article>
+        <h3 data-i18n="research.1.h">Supernovae</h3>
+        <p data-i18n="research.1.p">Understanding the physics of stellar deaths through observations. Mainly interested in large samples but every so often paying attention to unique individual events.</p>
+      </article>
+      <article>
+        <h3 data-i18n="research.2.h">Observing</h3>
+        <p data-i18n="research.2.p">At my core, I am an observational astronomer. Thus, I like to be close to observations and I never say no to an opportunity to go to an observatory. I have been to La Silla observatory many times and it is one of my favourite ones, together with Complejo Astronómico El Leoncito.</p>
+      </article>
+    </section>
+
+    <section id="publications">
+      <h2 data-i18n="pubs.h">Selected publications</h2>
+      <ol class="pubs">
+        <!-- Citations are names and titles: keep them in the original language. -->
+        <li><span dir="ltr">Pessi et al. (2026). <em>SN 2024afyu interpreted as a Pair Instability Supernova.</em> arXiv:2609.07931.</span> <a href="https://scixplorer.org/abs/2026arXiv260907931P/abstract" data-i18n="pubs.link">View on SciX</a></li>
+        <li><span dir="ltr">Pessi et al. (2024). <em>ELEPHANT: ExtragaLactic alErt Pipeline for Hostless AstroNomical Transients.</em> Astronomy &amp; Astrophysics, Volume 691, id.A181, 12 pp.</span> <a href="https://scixplorer.org/abs/2024A%26A...691A.181P/abstract" data-i18n="pubs.link">View on SciX</a></li>
+        <li><span dir="ltr">Pessi et al. (2019). <em>Comparison of the optical light curves of hydrogen-rich and hydrogen-poor type II supernovae.</em> Monthly Notices of the Royal Astronomical Society, Volume 488, Issue 3, p.4239-4257.</span> <a href="https://scixplorer.org/abs/2019MNRAS.488.4239P/abstract" data-i18n="pubs.link">View on SciX</a></li>
+        <li><span dir="ltr">Haack, De Bortoli &amp; Pessi (2020). <em>Astronomía en contexto de encierro punitivo: Sistematización del taller “Puntos Cardinales”.</em> Boletín de la Asociación Argentina de Astronomía, vol. 61B, p.242-244.</span> <a href="https://scixplorer.org/abs/2020BAAA...61B.242H/abstract" data-i18n="pubs.link">View on SciX</a></li>
+      </ol>
+    </section>
+
+    <section id="talks">
+      <h2 data-i18n="talks.h">Talks and outreach</h2>
+      <p data-i18n="talks.p">I have the ability to communicate and I tend to take advantage of this ability to tell people about science or to promote crazy ideas such as equality of opportunities and social justice.</p>
+
+      <h3 data-i18n="talks.conf.h">Conference talks</h3>
+      <ul class="talks">
+        <li>
+          <span dir="ltr"><strong>AT2022rze and the challenges of classifying luminous, long-lived, hydrogen-rich transients.</strong> <span data-i18n="talks.invited">Invited Speaker.</span> <a href="https://gsawg.wiki.ast.cam.ac.uk/index.php?title=Workshop2025:main">The 16th Gaia Science Alerts and ACME Time-Domain Workshop</a>.</span>
+          <time datetime="2025-09">Sep 2025</time>
+        </li>
+        <li>
+          <span dir="ltr"><strong>Beyond the Plateau: analysis and interpretation of hydrogen-rich supernova light curves in the LSST era.</strong> <span data-i18n="talks.invited">Invited Speaker.</span> <a href="https://cbpf.br/rubin_transients2025/">Shaping the Future of Time-Domain Astronomy with LSST</a>.</span>
+          <time datetime="2025-05">May 2025</time>
+        </li>
+      </ul>
+
+      <h3 data-i18n="talks.out.h">Outreach talks</h3>
+      <ul class="talks">
+        <li>
+          <span><span data-i18n="talks.out.1">Stellar deaths — how do stars end their lives?</span>, <a dir="ltr" href="https://aotwarsaw.com/events.html">Astronomy on Tap, Warsaw</a></span>
+          <time datetime="2026-03">Mar 2026</time>
+        </li>
+        <li>
+          <span><span data-i18n="talks.out.2">Participant of the program “Promoción y Difusión de las Carreras de FCAG”</span>, <a dir="ltr" href="https://www.youtube.com/watch?v=3ZdyPXgxrr4">La Plata</a></span>
+          <time datetime="2017-10">Oct 2017</time>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2 data-i18n="about.h">CAPTCHA</h2>
+      <div class="about">
+        <img class="portrait" src="images/photo.jpg" width="300" height="300"
+             alt="Portrait of Priscila J. Pessi" data-i18n-alt="about.photo.alt">
+        <div>
+          <p data-i18n="about.p" data-i18n-html>I grew up in a small town in Argentina where the night sky was amazing; now it is ruined by LED lights, unfortunately, like most skies. I say more about myself and my journey in astronomy and academia <a href="https://www.youtube.com/watch?v=h-gT1tRgvRY">in this video</a>. Note that the video is part of a great channel where many other early career astronomers talk about their experiences within academia; you can take a look at other videos <a href="https://www.youtube.com/@100YAA_FZMajidi">here</a>.</p>
+
+          <h3 data-i18n="life.h">Beyond astronomy</h3>
+          <p data-i18n="life.p1">I enjoy doing things that remind us that we are human. This section is called CAPTCHA because one of the unofficial definitions of the word is “Anything that a human must do to prove that they are not a computer”.</p>
+          <p data-i18n="life.p2">I avoided creating a personal website until now because of reasons like trying to avoid creating an online persona, but according to a very good friend, I need a website to prove that I care about my work, to help people find me, and to prove that I am not a crazy person. I don't think I've been particularly successful with that last premise, but here is the website.</p>
+          <p data-i18n="life.p3">If you feel like chatting a little more, please get in touch, because I really enjoy working in astronomy. Unless, of course, you are not human. For sure I will be looking for your personal website to investigate whether you are a crazy person or not (unfortunately, I cannot include emojis here. Did you know emojis are a universal language? Maybe one day we'll start including them in astronomy papers, together with publicity of companies that we will need to contact to be able to continue with our research).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 data-i18n="contact.h">Contact</h2>
+      <p><a href="mailto:priscila.pessi@ncbj.gov.pl">priscila.pessi@ncbj.gov.pl</a></p>
+      <p><a href="https://orcid.org/0000-0002-8041-8559">ORCID</a> · <a href="https://github.com/pjpessi">GitHub</a> · <a href="https://scholar.google.com/citations?user=Cp9quKYAAAAJ&amp;hl=en">Google Scholar</a></p>
+    </section>
+  </main>
+
+  <footer><small data-i18n="footer">© 2026 Priscila J. Pessi. Content licensed CC BY 4.0.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
